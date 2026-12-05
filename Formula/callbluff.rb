@@ -1,26 +1,26 @@
 class Callbluff < Formula
   desc "Deterministic anti-cheat in Rust for AI coding agents"
   homepage "https://github.com/jmeyerowitz/callbluff"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.1/callbluff-aarch64-apple-darwin.tar.gz"
-      sha256 "35c9c13fee2b2dd666f2f112b726753688c91e2eaf8fb4de5ce1e36b6487e9ec"
+      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.2/callbluff-aarch64-apple-darwin.tar.gz"
+      sha256 "1db120d9756e43eff8499a562a004e21afd76608b493040bd380dabb53adb1e3"
     else
-      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.1/callbluff-x86_64-apple-darwin.tar.gz"
-      sha256 "e982fdafefe0b96b87dc7526983cad11e0cd7ffc86731db7c7e04e9ffb8b3799"
+      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.2/callbluff-x86_64-apple-darwin.tar.gz"
+      sha256 "08fa3a858f3c648e6571bf7053789c5cbb24937ff279f86411cd81ebf123a89e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.1/callbluff-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "25a87dc70c927986334e70ff04a95c29bf1b7b11e002d3537e4c7a3c894a8587"
+      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.2/callbluff-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a6d92f06804430ca54a4572e832f6a2641216d5e369b8c39d05f1d84df02d0e6"
     else
-      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.1/callbluff-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "90e49dff7dbeb76ed9ae301fb7bdedbfd6856087b15c72d86a1ffb7dfc9a5691"
+      url "https://github.com/jmeyerowitz/callbluff/releases/download/v0.1.2/callbluff-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5c6fffc815652d8828cbf79847598d1636af4a336a95fb4382914592ab79aa97"
     end
   end
 
