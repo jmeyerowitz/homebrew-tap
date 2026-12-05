@@ -28,6 +28,13 @@ class Callbluff < Formula
     bin.install "callbluff"
   end
 
+  def caveats
+    <<~EOS
+      Run `callbluff setup` once to automatically connect callbluff to
+      Antigravity, Claude Code, Cursor, OpenAI Codex, and Gemini CLI.
+    EOS
+  end
+
   test do
     assert_match "callbluff", shell_output("#{bin}/callbluff --version")
     assert_match "assertion-weakened", shell_output("#{bin}/callbluff rules")
